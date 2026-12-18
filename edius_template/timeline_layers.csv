@@ -1,0 +1,59 @@
+﻿scene,layer,media_slot,in_tc,out_tc,x_px,y_px,w_px,h_px,center_offset_x_px,center_offset_y_px,size_pct_of_width,mask,anim_in,anim_out,grade,extra
+S1,Card 01,01,00:00:00:24,00:00:03:26,60,330,380,300,-710,-60,19.8,cutcorner,slide (dx -260 px),pixel,normal,outline
+S2,Card 02,02,00:00:04:06,00:00:10:03,120,600,260,160,-710,140,13.5,rect,pixel,pixel,bw,
+S2,Card 03,03,00:00:05:00,00:00:10:03,560,520,300,220,-250,90,15.6,rect,pixel,pixel,bw,
+S2,Card 04,04,00:00:07:00,00:00:10:03,980,140,420,280,230,-260,21.9,rect,tilt (-65 deg),pixel,normal,
+S2,Card 05,05,00:00:07:12,00:00:10:03,420,110,330,210,-375,-325,17.2,rect,pixel,pixel,normal,
+S3,Card 06,06,00:00:10:00,00:00:12:24,560,220,300,560,-250,-40,15.6,rect,tilt (60 deg),pixel,normal,
+S3,Card 07,07,00:00:10:08,00:00:12:24,900,220,170,250,25,-195,8.9,rect,pixel,pixel,normal,
+S3,Card 08,08,00:00:10:15,00:00:12:24,1110,300,300,500,300,10,15.6,rect,tilt (-55 deg),pixel,normal,
+S4a,Card 09,09,00:00:13:00,00:00:15:18,300,280,260,340,-530,-90,13.5,cutcorner,pixel,pixel,normal,outline
+S4a,Card 10,10,00:00:13:09,00:00:15:18,600,320,250,330,-235,-55,13.0,rect,pixel,pixel,normal,
+S4a,Card 11,11,00:00:13:18,00:00:15:18,880,250,300,400,70,-90,15.6,parallelogram,pixel,pixel,normal,
+S4b,Card 12,12,00:00:15:12,00:00:17:27,520,240,720,360,-80,-120,37.5,rect,tilt (55 deg),pixel,normal,
+S4b,Card 13,13,00:00:15:21,00:00:17:27,240,260,220,130,-610,-215,11.5,rect,pixel,pixel,normal,
+S4b,Card 14,14,00:00:15:27,00:00:17:27,420,740,220,130,-430,265,11.5,rect,pixel,pixel,normal,
+S4b,Card 15,15,00:00:16:03,00:00:17:27,1020,760,220,130,170,285,11.5,rect,pixel,pixel,normal,
+S5,Card 16,16,00:00:18:00,00:00:20:24,710,310,500,500,0,20,26.0,pentagon,scale,zoom,normal,"outline, motion_blur"
+S5,Card 17,17,00:00:18:06,00:00:20:24,90,230,260,150,-740,-235,13.5,rect,pixel,pixel,normal,
+S5,Card 18,18,00:00:18:12,00:00:20:24,380,820,260,150,-450,355,13.5,rect,pixel,pixel,normal,
+S5,Card 19,19,00:00:18:18,00:00:20:24,1500,760,260,150,670,295,13.5,rect,pixel,pixel,normal,
+S6,Card 20,20,00:00:21:06,00:00:24:06,860,640,440,240,120,220,22.9,rect,pixel,pixel,normal,
+S6,Card 21,21,00:00:21:18,00:00:24:06,1480,560,300,250,670,145,15.6,rect,pixel,pixel,normal,
+S7a,Card 22,22,00:00:24:00,00:00:27:12,80,60,240,170,-760,-395,12.5,rect,pixel,pixel,normal,
+S7a,Card 23,23,00:00:24:06,00:00:27:12,360,60,240,170,-480,-395,12.5,rect,pixel,pixel,normal,
+S7a,Card 24,24,00:00:24:12,00:00:27:12,120,280,460,330,-610,-95,24.0,rect,pixel,pixel,normal,
+S7a,Card 25,25,00:00:24:18,00:00:27:12,1000,230,430,300,255,-160,22.4,rect,slide (dx 220 px),pixel,normal,
+S7b,Card 26,26,00:00:27:06,00:00:31:12,1150,250,430,320,405,-130,22.4,rect,pixel,pixel,normal,
+S7b,Card 27,27,00:00:27:15,00:00:31:12,820,500,290,180,5,50,15.1,rect,pixel,pixel,normal,
+S7b,Card 28,28,00:00:28:18,00:00:31:12,1580,260,240,160,740,-200,12.5,rect,pixel,pixel,normal,
+S7b,Card 29,29,00:00:29:12,00:00:31:12,1060,560,160,330,180,185,8.3,rect,slide (dx -200 px),pixel,normal,
+S8,Card 30,30,00:00:32:00,00:00:35:03,150,250,260,440,-680,-70,13.5,rect,tilt (70 deg),pixel,normal,
+S8,Card 31,31,00:00:32:08,00:00:35:03,460,250,230,440,-385,-70,12.0,rect,tilt (70 deg),pixel,normal,
+S8,Card 32,32,00:00:32:15,00:00:35:03,740,250,260,440,-90,-70,13.5,rect,tilt (70 deg),pixel,normal,
+S9,Card 33,33,00:00:35:06,00:00:38:18,560,130,800,420,0,-200,41.7,rect,scale,fade,normal,
+S9,Card 34,34,00:00:35:18,00:00:38:18,420,640,300,190,-390,195,15.6,rect,pixel,fade,normal,
+S9,Card 35,35,00:00:35:24,00:00:38:18,780,650,300,190,-30,205,15.6,rect,pixel,fade,normal,
+S9,Card 36,36,00:00:36:00,00:00:38:18,1140,640,300,190,330,195,15.6,rect,pixel,fade,normal,
+-,Text 1,title,00:00:01:00,00:00:03:18,right edge 1800,330,,font 54 px,,,,,wipe right-to-left 18f,fade 9f,,متن اول شما اینجا
+-,Text 2,title,00:00:01:12,00:00:03:18,right edge 1800,410,,font 46 px,,,,,wipe right-to-left 18f,fade 9f,,خط دوم متن
+-,Text 3,title,00:00:01:24,00:00:03:18,right edge 1800,480,,font 46 px,,,,,wipe right-to-left 18f,fade 9f,,خط سوم متن
+-,Text 4,title,00:00:21:12,00:00:24:00,right edge 1400,300,,font 44 px,,,,,wipe right-to-left 18f,fade 9f,,عنوان صحنه ششم
+-,Text 5,title,00:00:21:21,00:00:24:00,right edge 1400,360,,font 36 px,,,,,wipe right-to-left 18f,fade 9f,,زیرنویس کوتاه
+-,Lower third 1,lower_thirds/bar_reveal_rtl_60f,00:00:04:24,00:00:09:18,bar right edge 1600,180,,,,,,,"PNG sequence (60f, last frame hold)",fade 8f,,زیرنویس شماره یک
+-,Lower third 2,lower_thirds/bar_reveal_rtl_60f,00:00:13:18,00:00:15:06,bar right edge 1300,840,,,,,,,"PNG sequence (60f, last frame hold)",fade 8f,,زیرنویس شماره دو
+-,Lower third 3,lower_thirds/bar_reveal_rtl_60f,00:00:25:00,00:00:26:27,bar right edge 1750,880,,,,,,,"PNG sequence (60f, last frame hold)",fade 8f,,زیرنویس شماره سه
+-,Lower third 4,lower_thirds/bar_reveal_rtl_60f,00:00:27:24,00:00:30:27,bar right edge 1750,880,,,,,,,"PNG sequence (60f, last frame hold)",fade 8f,,زیرنویس شماره چهار
+-,Lower third 5,lower_thirds/bar_reveal_rtl_60f,00:00:32:18,00:00:34:18,bar right edge 1150,900,,,,,,,"PNG sequence (60f, last frame hold)",fade 8f,,زیرنویس شماره پنج
+-,HUD ring 1,overlays/hud_ring_4s_loop,00:00:18:00,00:00:20:18,center 960,center 560,,,,,90% of 900 px,,fade 12f,fade 9f,,
+-,HUD ring 2,overlays/hud_ring_4s_loop,00:00:31:18,00:00:35:00,center 1900,center 520,,,,,110% of 900 px,,fade 12f,fade 9f,,
+-,Transition: Diagonal stripes wipe,transitions/stripes_wipe_24f,00:00:03:08,00:00:04:02,,,,,,,,,stripes,,,
+-,Transition: Glitch hit,transitions/glitch_12f,00:00:09:22,00:00:10:04,,,,,,,,,glitch,,,
+-,Transition: Dip to dark (veil),black color clip,00:00:12:15,00:00:13:00,,,,,,,,,dip,,,
+-,Transition: Dip to dark (veil),black color clip,00:00:17:18,00:00:18:03,,,,,,,,,dip,,,
+-,Transition: Zoom-through + glitch,transitions/glitch_12f,00:00:20:26,00:00:21:08,,,,,,,,,glitch,,,
+-,Transition: Glitch hit,transitions/glitch_12f,00:00:23:26,00:00:24:08,,,,,,,,,glitch,,,
+-,Transition: Dark flash,black color clip,00:00:31:06,00:00:32:00,,,,,,,,,dip,,,
+-,Transition: Dip to dark (veil),black color clip,00:00:34:24,00:00:35:09,,,,,,,,,dip,,,
+-,Transition: Fade through black to end slot,black color clip,00:00:38:06,00:00:38:18,,,,,,,,,fadeout,,,
+S10,End slot,logo / title,00:00:39:00,00:00:44:00,,,,,,,,,pixel_build_in on logo,,,لوگوی شما
